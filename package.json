@@ -1,0 +1,17 @@
+{
+  "name": "hogwarts-api",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cls & nodemon server.js & bruxos.js "
+  },
+  "keywords": ["Harry Potter", "Hogwarts", "Magic", "Wizards"],
+  "author": "Maria Eduarda de Andrade",
+  "license": "MIT",
+  "description": "Atividade ",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
